@@ -1,0 +1,30 @@
+{
+  "archive_sha256": "5e093a41d3971b51564c1ac6fd3edce13aa0dfe71f964dd7c53dfc3b1bc6e990",
+  "parts": [
+    {
+      "file": "CHI3242-data.zip.001",
+      "bytes": 18874368,
+      "sha256": "87266c3e039ac4a0e323147ba70b8f0e8bd375d892c5b33349eb2dce5b2b8cb5"
+    },
+    {
+      "file": "CHI3242-data.zip.002",
+      "bytes": 18874368,
+      "sha256": "3eeac84eff5c3775e885aadcd8ce1025d7402c1f17981f4c6facc04822f8229c"
+    },
+    {
+      "file": "CHI3242-data.zip.003",
+      "bytes": 18874368,
+      "sha256": "ae7027a798733fd6cac1de187f78bf0f81c45e41ef3704770ecc8065693562ed"
+    },
+    {
+      "file": "CHI3242-data.zip.004",
+      "bytes": 18874368,
+      "sha256": "73ca6d429d6fbe5d25b57bef39ed10b16c77225b0e967fb4ad17f379177789a9"
+    },
+    {
+      "file": "CHI3242-data.zip.005",
+      "bytes": 6523174,
+      "sha256": "d422310358888bfd198a16f31c9b5d237b41c260c7c9d971539813f757ac05e2"
+    }
+  ]
+}
